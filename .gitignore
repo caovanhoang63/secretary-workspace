@@ -1,0 +1,11 @@
+# Pre-change backups and diagnostic output are local, never committed —
+# but keep the empty skeleton directories tracked via .gitkeep.
+backups/*
+logs/*
+!backups/.gitkeep
+!logs/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+.venv/
